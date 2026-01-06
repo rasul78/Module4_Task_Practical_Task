@@ -1,0 +1,4 @@
+email:rasul_abilmazhinov@epam.com
+GitHub:https://github.com/rasul78/EcoTravel_AI.git
+youtube:https://youtu.be/t6QwY_SYzB0 
+Youtube-the recording the project
